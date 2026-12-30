@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rawaan: a free launcher for Android car head units</title>
+<meta name="description" content="A calm home screen for your car's Android head unit: 3D car, GPS speed, music, OBD gauges, cameras, CarPlay and Android Auto. Free, no account, no adverts.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#eef1fa;--quiet:#a7b0c8;--ground:#080c19;--plate:#121930;--line:#ffffff1a;--blue:#6b93ff}
+*{box-sizing:border-box;margin:0}
+body{background:linear-gradient(#141d3c,#080c19 46rem) var(--ground);color:var(--ink);font:1.0625rem/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:68rem;margin:auto;padding:0 1.5rem}
+h1{font-weight:300;font-size:clamp(2.25rem,6vw,4rem);line-height:1.1;letter-spacing:-.02em;max-width:16ch;text-wrap:balance}
+h2{font-weight:400;font-size:1.75rem;margin:4.5rem 0 1.25rem}
+h3{font-size:1.0625rem;font-weight:600}
+p{max-width:62ch}.quiet,dd{color:var(--quiet)}
+header{padding:4.5rem 0 2.5rem;display:grid;gap:1.25rem}
+a{color:var(--blue)}
+.get{justify-self:start;background:var(--blue);color:#071033;font-weight:600;text-decoration:none;padding:.9rem 1.75rem;border-radius:2rem}
+.get:hover{background:#89a9ff}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+img.shot{width:100%;height:auto;display:block;border-radius:1.25rem;border:1px solid var(--line)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem 2.5rem}
+dt{font-weight:600}dd{margin:.15rem 0 0}
+ol{padding-left:1.4rem;display:grid;gap:.6rem;max-width:62ch}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:.7rem 1rem .7rem 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.wide{overflow-x:auto}code{overflow-wrap:anywhere;font-size:.85em}
+footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>A calm home screen for your car</h1>
+<p class="quiet">Rawaan is a free launcher for Android head units. It shows your car in 3D, your real speed, your music and your phone on one quiet screen. No account, no adverts.</p>
+<a class="get" id="get" href="https://github.com/mharisjamal/rawaan-releases/releases/latest">Download Rawaan</a>
+<p class="quiet" id="about">Android 6 or newer, about 2 MB</p>
+</header>
+<img class="shot" src="home.webp" width="1600" height="900" alt="Rawaan home screen: a white car on a dark plain at night, with cards for map, music and trip, and a bar with Home, Map, Phone, Music, Apps, Sport and Settings">
+
+<h2>What it does</h2>
+<dl>
+<div><dt>Living scene</dt><dd>Your car in 3D, in your colour. The sky follows the real sun, the road follows your speed.</dd></div>
+<div><dt>Phone on the screen</dt><dd>CarPlay and Android Auto with a CPC200-CCPA type USB adapter, or the phone app your unit already has.</dd></div>
+<div><dt>Engine data</dt><dd>Dials, fault codes in plain words and warnings, with an ELM327 adapter over Bluetooth or Wi-Fi.</dd></div>
+<div><dt>Cameras</dt><dd>Front and back camera picture, on units that let apps open their cameras.</dd></div>
+<div><dt>Only real numbers</dt><dd>If your car does not report a value, Rawaan does not show one.</dd></div>
+<div><dt>Light</dt><dd>About 2 MB. Weak units get pictures in place of live 3D.</dd></div>
+</dl>
+
+<h2>Install</h2>
+<ol>
+<li>Copy the APK to a USB stick, or open this page in the browser of the unit.</li>
+<li>Open the file on the unit and allow the installation when Android asks.</li>
+<li>Press the home key and choose Rawaan.</li>
+</ol>
+
+<h2>Tested units</h2>
+<div class="wide"><table>
+<tr><th>Unit</th><th>State</th></tr>
+<tr><td>Virtual units with Android 6 and Android 15</td><td class="quiet">Tested</td></tr>
+<tr><td>Real Android head units, Android 6 or newer</td><td class="quiet">Should work. None confirmed yet.</td></tr>
+<tr><td>Windows CE units</td><td class="quiet">Not available</td></tr>
+<tr><td>Closed screens that only show CarPlay</td><td class="quiet">Not possible, they cannot install apps</td></tr>
+</table></div>
+
+<h2>What it sends</h2>
+<p>From version 0.7 on, Rawaan goes online over Wi-Fi for two things: to fetch new versions, and to report its own errors. A report holds the error, the model and the Android version of the unit. Names, places and numbers are blacked out before it is sent, and it is encrypted. Both can be switched off in the settings.</p>
+<p class="quiet" id="sum"></p>
+</main>
+<footer>
+<p>CarPlay is a trademark of Apple, Android Auto of Google. Rawaan belongs to neither. Use it with care: the road comes first.</p>
+</footer>
+<script>
+fetch('version.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
+  const own='https://github.com/mharisjamal/rawaan-releases/releases/download/';
+  if(!v.url.startsWith(own))return;
+  get.href=v.url;get.textContent='Download Rawaan '+v.version;
+  about.textContent='Android 6 or newer, '+(v.size/1048576).toFixed(1)+' MB';
+  const c=document.createElement('code');c.textContent=v.sha256;sum.append('SHA-256 of version '+v.version+': ',c);
+}).catch(()=>{});
+</script>
+</body>
+</html>
