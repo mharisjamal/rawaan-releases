@@ -34,20 +34,21 @@ footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
 <h1>A calm home screen for your car</h1>
 <p class="quiet">Rawaan is a free launcher for Android head units. It shows your car in 3D, your real speed, your music and your phone on one quiet screen. No account, no adverts.</p>
 <a class="get" id="get" href="https://github.com/mharisjamal/rawaan-releases/releases/latest">Download Rawaan</a>
-<p class="quiet" id="about">Android 6 or newer, about 2 MB</p>
+<p class="quiet" id="about">Android 6 or newer, about 2.5 MB</p>
 </header>
 <img class="shot" src="home.webp" width="1600" height="900" alt="Rawaan home screen: a white car on a dark plain at night, with cards for map, music and trip, and a bar with Home, Map, Phone, Music, Apps, Sport and Settings">
 
 <h2>What it does</h2>
 <dl>
 <div><dt>Living scene</dt><dd>Your car in 3D, in your colour. The sky follows the real sun, the road follows your speed.</dd></div>
+<div><dt>Your own model</dt><dd>32 shapes of ten cars, by their years: Civic, Corolla, City, Alto, Cultus, Swift, Yaris, Sportage, Fortuner and Haval H6. About 1.5 MB each, fetched when you pick one. Our own look-alikes, not exact copies.</dd></div>
 <div><dt>Offline map of Pakistan</dt><dd>Optional, about 200 MB. Shows where you are without internet. For directions it opens your own map app.</dd></div>
 <div><dt>Phone on the screen</dt><dd>CarPlay and Android Auto with a CPC200-CCPA type USB adapter, or the phone app your unit already has.</dd></div>
 <div><dt>Engine data</dt><dd>Dials, fault codes in plain words and warnings, with an ELM327 adapter over Bluetooth or Wi-Fi.</dd></div>
 <div><dt>Cameras</dt><dd>Front and back camera picture, on units that let apps open their cameras.</dd></div>
 <div><dt>Only real numbers</dt><dd>If your car does not report a value, Rawaan does not show one.</dd></div>
 <div><dt>Yours</dt><dd>Paint, wheels and number plate, or a photo of your own car, sent from your phone with a QR code. English and Urdu.</dd></div>
-<div><dt>Light</dt><dd>About 2 MB. Weak units get pictures in place of live 3D.</dd></div>
+<div><dt>Light</dt><dd>About 2.5 MB. Weak units get pictures in place of live 3D.</dd></div>
 </dl>
 
 <h2>Install</h2>
@@ -67,14 +68,14 @@ footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
 </table></div>
 
 <h2>What it sends</h2>
-<p>From version 0.7 on, Rawaan goes online over Wi-Fi for two things: to fetch new versions, and to report its own errors. If you ask for the offline map, version 0.12 and newer also fetch that, once, from this same place. Your position is never sent: the map is drawn on the unit. A report holds the error, the model, Android version and basic settings of the unit, and which app shows your phone screen. Names, places and numbers are blacked out before it is sent, and it is encrypted. Updates and reports can be switched off in the settings, and the map can be removed there.</p>
+<p>From version 0.7 on, Rawaan goes online over Wi-Fi for two things: to fetch new versions, and to report its own errors. If you ask for the offline map, version 0.12 and newer also fetch that, once, from this same place. If you pick a car model, version 0.15 and newer fetch that car the same way. Your position is never sent: the map is drawn on the unit. A report holds the error, the model, Android version and basic settings of the unit, and which app shows your phone screen. Names, places and numbers are blacked out before it is sent, and it is encrypted. Updates and reports can be switched off in the settings, and the map can be removed there.</p>
 <p class="quiet" id="sum"></p>
 
 <h2>Licences</h2>
 <p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Open Database Licence. The map is drawn with <a href="https://github.com/mapsforge/mapsforge/tree/0.25.0">Mapsforge</a> (<a href="licences/LGPL-3.txt">LGPL 3</a>, <a href="licences/GPL-3.txt">GPL 3</a>) and <a href="https://github.com/BigBadaboom/androidsvg">AndroidSVG</a> (<a href="licences/Apache-2.0.txt">Apache 2.0</a>). Every <a href="https://github.com/mharisjamal/rawaan-releases/releases/latest">release</a> with the map also holds a file ending in <code>relink.zip</code>, with the parts and steps to use your own version of Mapsforge.</p>
 </main>
 <footer>
-<p>CarPlay is a trademark of Apple, Android Auto of Google. Rawaan belongs to neither. Use it with care: the road comes first.</p>
+<p>CarPlay is a trademark of Apple, Android Auto of Google. Car names belong to their makers. Rawaan belongs to none of them, and none of them made or approved it. Use it with care: the road comes first.</p>
 </footer>
 <script>
 fetch('version.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
