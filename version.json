@@ -1,8 +1,8 @@
 {
-  "code": 8,
-  "version": "0.8",
+  "code": 9,
+  "version": "0.9",
   "minSdk": 23,
   "size": 2229236,
-  "sha256": "22b2eb3a6999d55cf616eda86e314df772a8ccd5d375ffa2c72384cbb03600be",
-  "url": "https://github.com/mharisjamal/rawaan-releases/releases/download/v0.8/Rawaan-0.8.apk"
+  "sha256": "90f9dc5ea4ae65be8e5fbf7288a5f40d550855a15083302c94eb89a1ee866f4a",
+  "url": "https://github.com/mharisjamal/rawaan-releases/releases/download/v0.9/Rawaan-0.9.apk"
 }
