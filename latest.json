@@ -1,8 +1,8 @@
 {
-  "code": 23,
-  "version": "0.23",
+  "code": 24,
+  "version": "0.24",
   "minSdk": 23,
-  "size": 2795694,
-  "sha256": "30e009027ad730c2c247924f3abc38bb0221a4d8340a5bba24db457e8195c5f6",
-  "url": "https://github.com/mharisjamal/drivegreet-app/releases/download/v0.23/DriveGreet-0.23.apk"
+  "size": 2795693,
+  "sha256": "a38edabfc46c43ffba6962ca8df7fc5fb2431a0db79793db60dc90aa5f42f0ba",
+  "url": "https://github.com/mharisjamal/drivegreet-app/releases/download/v0.24/DriveGreet-0.24.apk"
 }
