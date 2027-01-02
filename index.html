@@ -33,7 +33,7 @@ footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
 <header>
 <h1>A calm home screen for your car</h1>
 <p class="quiet">DriveGreet is a free launcher for Android head units. It shows your car in 3D, your real speed, your music and your phone on one quiet screen. No account, no adverts.</p>
-<a class="get" id="get" href="https://github.com/mharisjamal/rawaan-releases/releases/latest">Download DriveGreet</a>
+<a class="get" id="get" href="https://github.com/mharisjamal/drivegreet-app/releases/latest">Download DriveGreet</a>
 <p class="quiet" id="about">Android 6 or newer, about 2.5 MB</p>
 </header>
 <img class="shot" src="home.webp" width="1600" height="900" alt="DriveGreet home screen: a white car on a dark plain at night, with cards for map, music and trip, and a bar with Home, Map, Phone, Music, Apps, Sport and Settings">
@@ -74,14 +74,14 @@ footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
 <p class="quiet" id="sum"></p>
 
 <h2>Licences</h2>
-<p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Open Database Licence. The map is drawn with <a href="https://github.com/mapsforge/mapsforge/tree/0.25.0">Mapsforge</a> (<a href="licences/LGPL-3.txt">LGPL 3</a>, <a href="licences/GPL-3.txt">GPL 3</a>) and <a href="https://github.com/BigBadaboom/androidsvg">AndroidSVG</a> (<a href="licences/Apache-2.0.txt">Apache 2.0</a>). Every <a href="https://github.com/mharisjamal/rawaan-releases/releases/latest">release</a> with the map also holds a file ending in <code>relink.zip</code>, with the parts and steps to use your own version of Mapsforge.</p>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Open Database Licence. The map is drawn with <a href="https://github.com/mapsforge/mapsforge/tree/0.25.0">Mapsforge</a> (<a href="licences/LGPL-3.txt">LGPL 3</a>, <a href="licences/GPL-3.txt">GPL 3</a>) and <a href="https://github.com/BigBadaboom/androidsvg">AndroidSVG</a> (<a href="licences/Apache-2.0.txt">Apache 2.0</a>). Every <a href="https://github.com/mharisjamal/drivegreet-app/releases/latest">release</a> with the map also holds a file ending in <code>relink.zip</code>, with the parts and steps to use your own version of Mapsforge.</p>
 </main>
 <footer>
 <p>CarPlay is a trademark of Apple, Android Auto of Google. Car names and emblems belong to their makers. DriveGreet belongs to none of them, and none of them made or approved it. Use it with care: the road comes first.</p>
 </footer>
 <script>
-fetch('version.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
-  const own='https://github.com/mharisjamal/rawaan-releases/releases/download/';
+fetch('latest.json',{cache:'no-cache'}).then(r=>r.json()).then(v=>{
+  const own='https://github.com/mharisjamal/drivegreet-app/releases/download/';
   if(!v.url.startsWith(own))return;
   get.href=v.url;get.textContent='Download DriveGreet '+v.version;
   about.textContent='Android 6 or newer, '+(v.size/1048576).toFixed(1)+' MB';

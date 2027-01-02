@@ -4,7 +4,7 @@ Mapsforge 0.25.0 (mapsforge-core, -map, -map-reader, -map-android)
   Copyright by the Mapsforge authors. GNU Lesser General Public License, version 3: LGPL-3.txt and GPL-3.txt.
   Source: https://github.com/mapsforge/mapsforge/tree/0.25.0
   You may exchange this library in DriveGreet for your own version. The parts and the steps for that are in
-  DriveGreet-<version>-relink.zip at https://github.com/mharisjamal/rawaan-releases/releases
+  DriveGreet-<version>-relink.zip at https://github.com/mharisjamal/drivegreet-app/releases
 
 AndroidSVG 1.4
   Copyright by Paul LeBeau. Apache License 2.0: Apache-2.0.txt.
