@@ -2,8 +2,8 @@
 
 A free launcher for Android car head units. No account, no adverts.
 
-Download the newest APK under [Releases](https://github.com/mharisjamal/drivegreet-app/releases/latest). Versions from 0.7 on update themselves over Wi-Fi.
+Download the newest APK under [Releases](https://github.com/mharisjamal/drivegreet-app/releases/latest). It updates itself over Wi-Fi.
 
 DriveGreet is young: it has been tested on virtual units, not yet on many real ones.
 
-Up to version 0.20 the app had another name. It is the same app, so an installed one simply updates.
+Version 0.22 is a new app to Android. If you have an older one, remove it first and install this one. Later versions then arrive by themselves.

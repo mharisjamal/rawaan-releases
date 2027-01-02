@@ -7,18 +7,18 @@
 <meta name="description" content="A calm home screen for your car's Android head unit: 3D car, GPS speed, music, OBD gauges, cameras, CarPlay and Android Auto. Free, no account, no adverts.">
 <link rel="icon" href="icon.png">
 <style>
-:root{--ink:#eef1fa;--quiet:#a7b0c8;--ground:#080c19;--plate:#121930;--line:#ffffff1a;--blue:#6b93ff}
+:root{--ink:#f4f2ef;--quiet:#aaa59e;--ground:#0b0b0a;--line:#ffffff1a;--live:#f09a5e}
 *{box-sizing:border-box;margin:0}
-body{background:linear-gradient(#141d3c,#080c19 46rem) var(--ground);color:var(--ink);font:1.0625rem/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
+body{background:linear-gradient(#1f1e1c,#0b0b0a 46rem) var(--ground);color:var(--ink);font:1.0625rem/1.6 system-ui,"Segoe UI",Roboto,sans-serif}
 main,footer{max-width:68rem;margin:auto;padding:0 1.5rem}
 h1{font-weight:300;font-size:clamp(2.25rem,6vw,4rem);line-height:1.1;letter-spacing:-.02em;max-width:16ch;text-wrap:balance}
 h2{font-weight:400;font-size:1.75rem;margin:4.5rem 0 1.25rem}
 h3{font-size:1.0625rem;font-weight:600}
 p{max-width:62ch}.quiet,dd{color:var(--quiet)}
 header{padding:4.5rem 0 2.5rem;display:grid;gap:1.25rem}
-a{color:var(--blue)}
-.get{justify-self:start;background:var(--blue);color:#071033;font-weight:600;text-decoration:none;padding:.9rem 1.75rem;border-radius:2rem}
-.get:hover{background:#89a9ff}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+a{color:var(--live)}.brand{display:flex;align-items:center;gap:.75rem;font-weight:600;font-size:1.25rem;margin-bottom:1.5rem}
+.get{justify-self:start;background:#fff;color:#0a0a0a;font-weight:600;text-decoration:none;padding:.9rem 1.75rem;border-radius:2rem}
+.get:hover{background:#dedbd6}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 img.shot{width:100%;height:auto;display:block;border-radius:1.25rem;border:1px solid var(--line)}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem 2.5rem}
 dt{font-weight:600}dd{margin:.15rem 0 0}
@@ -31,12 +31,13 @@ footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
 <body>
 <main>
 <header>
+<p class="brand"><img src="logo.svg" width="44" height="44" alt="">DriveGreet</p>
 <h1>A calm home screen for your car</h1>
 <p class="quiet">DriveGreet is a free launcher for Android head units. It shows your car in 3D, your real speed, your music and your phone on one quiet screen. No account, no adverts.</p>
 <a class="get" id="get" href="https://github.com/mharisjamal/drivegreet-app/releases/latest">Download DriveGreet</a>
-<p class="quiet" id="about">Android 6 or newer, about 2.5 MB</p>
+<p class="quiet" id="about">Android 6 or newer, about 2.7 MB</p>
 </header>
-<img class="shot" src="home.webp" width="1600" height="900" alt="DriveGreet home screen: a white car on a dark plain at night, with cards for map, music and trip, and a bar with Home, Map, Phone, Music, Apps, Sport and Settings">
+<img class="shot" src="home.webp" width="1600" height="900" alt="DriveGreet home screen: an orange car driving at night with its lamps on, the speed, and cards for map, music and trip, and a bar with Home, Map, Phone, Music, Apps, Sport and Settings">
 
 <h2>What it does</h2>
 <dl>
@@ -70,7 +71,7 @@ footer{padding-block:4rem;color:var(--quiet);font-size:.95rem}
 </table></div>
 
 <h2>What it sends</h2>
-<p>From version 0.7 on, DriveGreet goes online over Wi-Fi for two things: to fetch new versions, and to report its own errors. If you ask for the offline map, version 0.12 and newer also fetch that, once, from this same place. If you pick a car model, version 0.15 and newer fetch that car the same way. Your position is never sent: the map is drawn on the unit. A report holds the error, the model, Android version and basic settings of the unit, and which app shows your phone screen. Names, places and numbers are blacked out before it is sent, and it is encrypted. Updates and reports can be switched off in the settings, and the map can be removed there.</p>
+<p>DriveGreet goes online over Wi-Fi for two things: to fetch new versions, and to report its own errors. If you ask for the offline map, it also fetches that, once, from this same place. If you pick a car model, it fetches that car the same way. Your position is never sent: the map is drawn on the unit. A report holds the error, the model, Android version and basic settings of the unit, and which app shows your phone screen. Names, places and numbers are blacked out before it is sent, and it is encrypted. Updates and reports can be switched off in the settings, and the map can be removed there.</p>
 <p class="quiet" id="sum"></p>
 
 <h2>Licences</h2>
